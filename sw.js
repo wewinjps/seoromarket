@@ -1,9 +1,10 @@
 /* SEOROMARKET — 글로벌 K-마켓 — installable offline shell (own service worker, scope ./) */
-const CACHE = "seoromarket-v1";
+const CACHE = "seoromarket-v3";
 const CORE = [
   "./",
   "./index.html",
   "./manifest.json",
+  "./pwa-install.js",
   "./icons/icon-192.png",
   "./icons/icon-512.png",
   "./icons/apple-touch-icon-180.png"
