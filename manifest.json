@@ -1,7 +1,7 @@
 {
   "id": "./",
   "name": "SEOROMARKET — 글로벌 K-마켓",
-  "short_name": "SEOROMARKET",
+  "short_name": "서로마켓",
   "description": "한국 물건을 세계로. 소상공인 입점과 12개국 배송·관세 안내를 한 곳에서.",
   "lang": "ko",
   "dir": "ltr",
@@ -14,8 +14,8 @@
     "browser"
   ],
   "orientation": "any",
-  "background_color": "#F4F5F7",
-  "theme_color": "#E52528",
+  "background_color": "#FFF4EF",
+  "theme_color": "#FF6F62",
   "categories": [
     "shopping",
     "lifestyle"
