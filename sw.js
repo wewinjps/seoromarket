@@ -1,5 +1,5 @@
 /* SEOROMARKET — 글로벌 K-마켓 — installable offline shell (own service worker, scope ./) */
-const CACHE = "seoromarket-v10";
+const CACHE = "seoromarket-v11";
 const CORE = [
   "./",
   "./index.html",
