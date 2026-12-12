@@ -1,6 +1,7 @@
 /* SEOROMARKET — 글로벌 K-마켓 — installable offline shell (own service worker, scope ./) */
-const CACHE = "seoromarket-v12-i1212";
+const CACHE = "seoromarket-v13-i1212b";
 const CORE = [
+  "./icon-install.js",
   "./",
   "./index.html",
   "./manifest.json",
